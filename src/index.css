@@ -1,0 +1,111 @@
+/* ==========================================================================
+   DESIGN TOKENS & COLOR THEME - Aesthetic, Cohesive & Modern
+   ========================================================================== */
+:root {
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, Monaco, monospace;
+
+  /* Unified, Soft Slate-Blue Canvas & Layered Surfaces */
+  --bg-page: #f2f6fb;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e7eff7;
+  --bg-subtle-hover: #dbe7f3;
+
+  /* Typography Scale */
+  --text-main: #0c1b2e;
+  --text-secondary: #41556b;
+  --text-muted: #5d7288;
+  --text-light: #8ea1b5;
+
+  /* Primary Deep Academic Navy Theme (matches MVSS logo) */
+  --primary-navy: #174f78;
+  --primary-navy-dark: #0e3554;
+  --primary-navy-light: #e4f0fa;
+  --primary-navy-border: #b6d4ec;
+
+  /* Accent Jewel Teal (matches MVSS logo) */
+  --accent-teal: #087e89;
+  --accent-teal-light: #e0f5f6;
+  --accent-teal-border: #9be0e4;
+
+  /* Hairline Borders & Shadows */
+  --border-hairline: rgba(23, 79, 120, 0.1);
+  --border-strong: rgba(23, 79, 120, 0.18);
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-sm: 0 2px 6px -1px rgba(15, 23, 42, 0.04), 0 1px 3px -1px rgba(15, 23, 42, 0.02);
+  --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.05), 0 1px 4px -1px rgba(15, 23, 42, 0.02);
+  --shadow-card-hover: 0 16px 36px -4px rgba(14, 48, 79, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.04);
+  --shadow-modal: 0 25px 50px -12px rgba(15, 23, 42, 0.15);
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Layout Rhythm */
+  --container-max: 1140px;
+  --section-spacing-y: 7.5rem;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background-color: var(--bg-page);
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-display);
+  color: var(--text-secondary);
+  background-color: var(--bg-page);
+  line-height: 1.65;
+  letter-spacing: -0.012em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img, svg {
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background-color: var(--bg-subtle);
+  color: var(--primary-navy);
+  padding: 0.2em 0.45em;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-hairline);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 1.75rem;
+}
+
+.section-padding {
+  padding: var(--section-spacing-y) 0;
+}
+
+.bg-surface {
+  background-color: transparent;
+}
+
+.text-center {
+  text-align: center;
+}

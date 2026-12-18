@@ -1,0 +1,16 @@
+{
+  "name": "MVSS — MV Statistical Solution",
+  "short_name": "MVSS",
+  "description": "Official MVSS Installer and Windows desktop statistical analysis suite powered by R.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f2f6fb",
+  "theme_color": "#174f78",
+  "icons": [
+    {
+      "src": "/MVSSCLOGO.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
