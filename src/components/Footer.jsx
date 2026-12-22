@@ -11,7 +11,7 @@ export default function Footer() {
           {/* Brand Info */}
           <div className="footer-col-brand">
             <div className="footer-brand-header">
-              <img src="/MVSSCLOGO.svg" alt="MVSS Logo" className="footer-logo-img" />
+              <img src="/MVSSCLOGO.svg" alt="MVSS — MV Statistical Solutions logo" width="32" height="32" className="footer-logo-img" />
               <div className="footer-brand-title-wrap">
                 <span className="footer-brand-name">MVSS</span>
                 <span className="footer-brand-badge">Academic Suite</span>

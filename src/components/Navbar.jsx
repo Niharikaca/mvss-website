@@ -37,7 +37,7 @@ export default function Navbar() {
         {/* Brand Section */}
         <a href="#home" className="nav-brand" aria-label="MVSS Home">
           <div className="nav-logo-box">
-            <img src="/MVSSCLOGO.svg" alt="MVSS Logo" className="nav-logo-img" />
+            <img src="/MVSSCLOGO.svg" alt="MVSS — MV Statistical Solutions logo" width="40" height="40" className="nav-logo-img" />
           </div>
           <div className="nav-brand-text">
             <span className="nav-brand-title">MVSS</span>
