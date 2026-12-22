@@ -15,6 +15,7 @@
     />
     <meta name="author" content="Mavitha T S" />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <link rel="canonical" href="https://www.mvstatisticalsolutions.com/" />
     <link rel="icon" type="image/svg+xml" href="/MVSSCLOGO.svg" />
     <link rel="manifest" href="/manifest.webmanifest" />
 
@@ -46,53 +47,20 @@
       rel="stylesheet"
     />
 
-    <!-- Structured Data: SoftwareApplication + FAQPage -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "SoftwareApplication",
-            "name": "MVSS — MV Statistical Solution",
-            "alternateName": ["MVSS", "MVSS Installer", "MV Statistical Solution"],
-            "operatingSystem": "Windows 10, Windows 11 (64-bit)",
-            "applicationCategory": "EducationalApplication",
-            "applicationSubCategory": "Statistical Analysis Software",
-            "softwareVersion": "1.0.1",
-            "description": "MVSS (MV Statistical Solution) is a standalone offline desktop statistical analysis software for Windows powered by Portable R 4.6.2.",
-            "downloadUrl": "https://github.com/Niharikaca/mvss-installer/releases/download/v1.0.1/MVSS-Setup-1.0.1.exe",
-            "author": {
-              "@type": "Person",
-              "name": "Mavitha T S"
-            },
-            "offers": {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "USD"
-            }
-          },
-          {
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "What is MVSS (MV Statistical Solution)?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "MVSS is a standalone Windows desktop statistical analysis application powered by Portable R 4.6.2 for t-tests, ANOVA, regression, charts, and sample size calculations."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Does the MVSS installer require R or an internet connection?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "No. The MVSS Windows installer bundles Portable R 4.6.2 and all required packages, running 100% offline with zero extra setup."
-                }
-              }
-            ]
-          }
-        ]
+        "@type": "SoftwareApplication",
+        "name": "MVSS Statistical Software",
+        "applicationCategory": "ScientificApplication",
+        "operatingSystem": "Windows 10, Windows 11",
+        "description": "MVSS is statistical analysis software for Windows that supports t-tests, ANOVA, regression, charts and sample size calculations offline.",
+        "url": "https://www.mvstatisticalsolutions.com/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "MV Statistical Solution",
+          "url": "https://www.mvstatisticalsolutions.com/"
+        }
       }
     </script>
   </head>
